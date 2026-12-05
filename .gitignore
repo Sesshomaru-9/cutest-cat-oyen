@@ -1,0 +1,5 @@
+kit/
+kit.zip
+render/
+__pycache__/
+*.pyc
